@@ -1,0 +1,552 @@
+:root {
+  --button_color: white;
+  --bg_b: orange;
+  --family: Arial, sans-serif;
+  --primary: cyan;
+  --dark: #232323;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-transform: capitalize;
+}
+
+/* ---------- NAVBAR ---------- */
+nav {
+  background-color: #232323d4;
+  height: 50px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1;
+}
+.logo {
+  color: aliceblue;
+  width: 50px;
+  height: 50px;
+  font-size: 25px;
+}
+.logo:hover {
+  text-shadow: 2px 2px 0px green;
+  cursor: pointer;
+}
+ul {
+  list-style-type: none;
+}
+li {
+  display: inline;
+  margin: 10px;
+  padding-top: 20px;
+}
+li a {
+  text-decoration: none;
+  color: aqua;
+  font-weight: 700;
+  transition: 0.3s ease;
+  text-transform: capitalize;
+  font-family: Courier, monospace;
+}
+li a:hover {
+  border-bottom: 2px solid cyan;
+}
+nav  .fa-solid{
+    display: none;
+}
+/*----------------Entet---------------*/
+.Entet {
+  width: 100%;
+  height: 600px;
+  box-sizing: border-box;
+  background-image: url(122568.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  background-attachment: fixed;
+}
+.Entet_content {
+  display: grid;
+  gap: 50px;
+}
+.title_entet {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  text-transform: capitalize;
+  text-align: center;
+}
+.big {
+  font-size: 80px;
+  color: greenyellow;
+  display: block;
+}
+.small {
+  color: cyan;
+  font-size: 24px;
+}
+div .button {
+  display: flex;
+  justify-content: space-around;
+  margin-left: 20px;
+}
+.button_entet {
+  padding: 7px 25px;
+  color: black;
+  background-color: cyan;
+  border-radius: 10px;
+  border: 2px solid cyan;
+  font-family: Courier, monospace;
+  font-weight: 600;
+  cursor: pointer;
+}
+.button_entet2 {
+  padding: 10px 30px;
+  color: white;
+  background-color: transparent;
+  border-radius: 10px;
+  border: 2px solid cyan;
+  font-family: Courier, monospace;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 110px;
+  transition: 0.3s ease;
+}
+.button_entet2:hover {
+  background-color: aqua;
+  color: black;
+  transform: scale(1.3, 1.3);
+}
+.icons_entet i {
+  color: aqua;
+  padding: 15px;
+  transition: 0.3s ease;
+  margin-top: 10px;
+}
+.icons_entet i:hover {
+  opacity: 1;
+  color: cyan;
+  transform: scale(1.3, 1.3);
+}
+
+/* ---------- SERVICES ---------- */
+main {
+  background-color: #222;
+  color: white;
+  padding: 60px 0;
+}
+
+section.service {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 0;
+  background: linear-gradient(145deg, #111, #1a1a1a);
+  transition: 0.3s ease;
+}
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+  color: cyan;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.flex_part_s {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.part_section {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 20px;
+  padding: 25px;
+  width: 320px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.05);
+  transition: 0.4s ease;
+}
+
+.part_section:hover {
+  transform: translateY(-10px);
+  border-color: cyan;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+  cursor: pointer;
+}
+
+.part_section .icon_title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.part_section .icon_title i {
+  color: cyan;
+  font-size: 28px;
+}
+
+.titre_part_section {
+  font-size: 20px;
+  color: gold;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px black;
+}
+
+.paragraphe_part_section {
+  color: #ccc;
+  font-size: 15px;
+  line-height: 1.5;
+  padding: 10px;
+  text-align: start;
+  margin-bottom: 15px;
+}
+
+#button_part_section {
+  border-radius: 15px;
+  border: 1px solid cyan;
+  padding: 8px 25px;
+  background-color: cyan;
+  color: black;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+#button_part_section:hover {
+  background-color: transparent;
+  color: cyan;
+  letter-spacing: 0.5px;
+  box-shadow: 0 0 5px cyan;
+  transform: scale(1.01);
+}
+
+/* ---------- TEAM ---------- */
+section.team {
+  padding: 80px 0;
+  background-color: #0d0d0d;
+  color: white;
+  text-align: center;
+}
+
+.team h1 {
+  font-size: 36px;
+  color: cyan;
+  margin-bottom: 10px;
+}
+
+.team-subtitle {
+  color: #aaa;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 0 20px;
+}
+
+.team-card {
+  background: #1a1a1a;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 250px;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  position: relative;
+}
+
+.team-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+}
+
+.team-img {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.team-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-img img {
+  transform: scale(1.1);
+}
+
+.team-info {
+  padding: 15px;
+}
+
+.team-info h2 {
+  font-size: 20px;
+  margin-bottom: 5px;
+  color: gold;
+}
+
+.team-info p {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 15px;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.socials i {
+  color: cyan;
+  font-size: 18px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.socials i:hover {
+  color: gold;
+  transform: scale(1.2);
+}
+/*-------------CONTACT--------------*/
+.contact-section {
+  padding: 60px 5%;
+  background: linear-gradient(135deg, #0d0d0d, #101820);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.1);
+}
+
+.contact-section h1 {
+  text-align: center;
+  font-size: 2.2em;
+  margin-bottom: 25px;
+  color: cyan;
+  letter-spacing: 1px;
+}
+
+/* -------- FORMULAIRE -------- */
+.contact-form {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+.contact-form .data,
+.contact-form .comment {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex: 1;
+  min-width: 280px;
+}
+
+.contact-form label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: cyan;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background-color: #0a0a0a;
+  color: white;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  box-shadow: inset 0 0 4px cyan;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  box-shadow: 0 0 8px cyan;
+  transform: scale(1.02);
+}
+
+.contact-form button {
+  background-color: cyan;
+  color: black;
+  font-weight: bold;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  text-transform: uppercase;
+}
+
+.contact-form button:hover {
+  background-color: transparent;
+  color: cyan;
+  box-shadow: 0 0 10px cyan;
+  transform: scale(1.05);
+}
+
+/* -------- INFORMATIONS -------- */
+.contact-information {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  background-color: rgba(255, 255, 255, 0.03);
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.email-phone {
+  flex: 1;
+  min-width: 250px;
+}
+
+.email,
+.phone {
+  margin-bottom: 20px;
+  border: 1px solid cyan;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.email h4,
+.phone h4 {
+  color: cyan;
+  padding-bottom: 15px;
+  font-size: 1.3em;
+  margin-bottom: 5px;
+  display: flex;
+  gap: 40px;
+}
+.email h4 span,
+.phone h4 span{
+    color: gold;
+}
+
+.phone h3{
+  padding: 18px;
+  background-color: rgba(206, 206, 206, 0.405);
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.email a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s ease;
+  padding: 18px 130px;
+  background-color: rgba(206, 206, 206, 0.405);
+  border-radius: 10px;
+}
+
+.email a:hover {
+  color: cyan;
+  text-decoration: none;
+}
+
+
+.local iframe {
+  flex: 1;
+  width: 100%;
+  max-width: 600px;
+  height: 300px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+/* -------- RESPONSIVE -------- */
+@media (max-width: 900px) {
+  /*------------------------NAVBAR-------------------------------*/
+
+  nav{
+    justify-content: space-around;
+  }
+  nav ul{
+    position: fixed;
+    right: 0;
+    margin:0;
+    padding: 50px 4px;
+    top: 0;
+    height: 100vh;
+    background-color:#101820 ;
+    width: 200px;
+    transform: translateX(200px);
+    transition: 0.6S ease;
+  }
+  nav ul li{
+    display:block;
+    background-color:#393d40;
+    border: 1px solid black;
+    margin: 0;
+  }
+   nav ul li a{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    width: 100%;
+    padding: 10px 15px 20px 15px;
+    text-align: center;
+   }
+   nav ul li a:hover{
+    border: none;
+    color: cyan;
+    transform: scale(1.1);
+   }
+   nav  .fa-solid{
+    display: block;
+}
+   
+   
+  .contact-form {
+    flex-direction: column;
+  }
+
+  .contact-information {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .local iframe {
+    width: 100%;
+    height: 300px;
+  }
+  .email, .phone{
+    width:95%;
+    overflow: hidden;
+  }
+  .email a{
+    padding:18px 70px ;
+  }
+  .phone h3{
+    padding:18px 104px;
+  }
+   
+ 
+}

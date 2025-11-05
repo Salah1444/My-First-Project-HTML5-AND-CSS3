@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <script src="jquery.js"></script>
+    <title>boocks</title>
+  </head>
+  <body>
+    <!-----------------------Section HEADER------------------------------>
+    <header>
+      <nav class="nzvbar">
+        <div class="logo"><h3>logo </h3></div>
+        <ul>
+          <i class="fa-solid fa-x" style="color: white;z-index: 9999;position: absolute; right:13px;top:10px;"></i>
+          <li><a href="#Home">home<i class="fa-solid fa-home" "></i></a></li>
+          <li><a href="#About">about<i class="fa-solid fa-user"></i></a></li>
+          <li><a href="#Service">service<i class="fa-solid fa-gear"></i></a></li>
+          <li><a href="#Contact">contact<i class="fa-solid fa-phone"></i></a></li>
+        </ul>
+       <i class="fa-solid fa-bars" style="color: white;" ></i>
+      </nav>
+      <hr />
+      <div id='Home'class="Entet">
+        <div class="Entet_content">
+          <h2 class="title_entet">
+            <span class="big">lorem</span
+            ><span class="small">epsum dolor amet</span>
+          </h2>
+          <div class="button">
+            <button class="button_entet" onclick="">learn more</button>
+            <button class="button_entet2">click me</button>
+          </div>
+          <div class="icons_entet">
+            <i class="fa-brands fa-facebook fa-2xl"></i>
+            <i class="fa-brands fa-square-whatsapp fa-2xl"></i>
+            <i class="fa-brands fa-linkedin fa-2xl"></i>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-----------------------Section MEAN------------------------------>
+    <main>
+      <!-----------------------Section SERVICE------------------------------>
+      <div id="Service">
+        <h1>Nos Services</h1>
+        <section class="service">
+          <div class="flex_part_s">
+            <div class="part_section">
+              <div class="icon_title">
+                <i class="fa-solid fa-code fa-2xl"></i>
+                <h3 class="titre_part_section">Développement Web</h3>
+              </div>
+              <p class="paragraphe_part_section">
+                Nous concevons des sites modernes, rapides et adaptés à tous les
+                appareils. De la conception à la mise en ligne, nous réalisons
+                votre projet web sur mesure.
+              </p>
+              <button id="button_part_section">
+                <i class="fa-solid fa-plus fa-beat"></i>&nbsp;&nbsp;En savoir
+                plus
+              </button>
+            </div>
+
+            <div class="part_section">
+              <div class="icon_title">
+                <i class="fa-solid fa-brain fa-2xl"></i>
+                <h3 class="titre_part_section">Intelligence Artificielle</h3>
+              </div>
+              <p class="paragraphe_part_section">
+                Intégrez l’IA à vos solutions. Nous développons des systèmes
+                intelligents capables d’analyser, prédire et automatiser vos
+                processus métier.
+              </p>
+              <button id="button_part_section">
+                <i class="fa-solid fa-plus fa-beat"></i>&nbsp;&nbsp;En savoir
+                plus
+              </button>
+            </div>
+
+            <div class="part_section">
+              <div class="icon_title">
+                <i class="fa-solid fa-pen-nib fa-2xl"></i>
+                <h3 class="titre_part_section">Design & Branding</h3>
+              </div>
+              <p class="paragraphe_part_section">
+                Une image forte, un style unique. Nous créons des identités
+                visuelles cohérentes et percutantes pour valoriser votre marque.
+              </p>
+              <button id="button_part_section">
+                <i class="fa-solid fa-plus fa-beat"></i>&nbsp;&nbsp;En savoir
+                plus
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-----------------------Section TEAM------------------------------>
+      <section class="team"  id="About">
+        <h1>Notre Équipe</h1>
+        <p class="team-subtitle">
+          Des experts passionnés au service de votre réussite
+        </p>
+
+        <div class="team-container">
+          <div class="team-card">
+            <div class="team-img">
+              <img src="membre1.jpg" alt="Membre 1" />
+            </div>
+            <div class="team-info">
+              <h2>Amine El Fassi</h2>
+              <p>Développeur Front-End</p>
+              <div class="socials">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-github"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-img">
+              <img src="membre3.jpg" alt="Membre 2" />
+            </div>
+            <div class="team-info">
+              <h2>Sarah Boulmane</h2>
+              <p>UI / UX Designer</p>
+              <div class="socials">
+                <i class="fa-brands fa-behance"></i>
+                <i class="fa-brands fa-dribbble"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-img">
+              <img src="membre2.jpg" alt="Membre 3" />
+            </div>
+            <div class="team-info">
+              <h2>Omar Hachimi</h2>
+              <p>Chef de Projet</p>
+              <div class="socials">
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-----------------------Section CONTACT------------------------------>
+      <section id="Contact" class="contact-section">
+        <h1>Contactez-nous</h1>
+        <form class="contact-form">
+          <div class="data">
+            <label for="name">Nom</label>
+            <input type="text" id="name" placeholder="Votre nom" required />
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Votre email" required />
+          </div>
+          <div class="comment">
+            <textarea placeholder="Votre message" rows="5" required></textarea>
+            <button type="submit">Envoyer</button>
+          </div>
+        </form>
+        <div class="contact-information">
+          <div class="email-phone">
+            <div class="email">
+
+              <h4><span><i class="fa-solid fa-envelope" ></i></span>l'adresse de gmail:</h4>
+              <a
+                href="mailto:salahbouydss@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                salahbouydsse@gmail.com
+              </a>
+            </div>
+            <div class="phone">
+              <h4><span><i class="fa-solid fa-phone"></i></span>Le numero de telephone</h4>
+              <h3>+212-6714-04252</h3>
+            </div>
+          </div>
+          <div class="local">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3440.4593607878132!2d-9.595070735814314!3d30.423077400000015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdb3b6f4389a28c5%3A0xa342986ff203e64a!2s14%20Rue%20Fal%20Ould%20Oumair%2C%20Agadir%2080000!5e0!3m2!1sfr!2sma!4v1761781014825!5m2!1sfr!2sma"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+  <script src="project.js"></script>
+</html>
