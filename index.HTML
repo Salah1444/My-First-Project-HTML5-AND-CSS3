@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
+    
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
@@ -11,6 +11,7 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+    <link rel="stylesheet" href="style.css" />
 
     <script src="jquery.js"></script>
     <title>boocks</title>
@@ -22,9 +23,10 @@
         <div class="logo"><h3>logo </h3></div>
         <ul>
           <i class="fa-solid fa-x" style="color: white;z-index: 9999;position: absolute; right:13px;top:10px;"></i>
-          <li><a href="#Home">home<i class="fa-solid fa-home" "></i></a></li>
-          <li><a href="#About">about<i class="fa-solid fa-user"></i></a></li>
+          <li><a href="#Home">Accueil <i class="fa-solid fa-home" "></i></a></li>
+          <li><a href="#About">Propos<i class="fa-solid fa-user"></i></a></li>
           <li><a href="#Service">service<i class="fa-solid fa-gear"></i></a></li>
+          <li><a href="#Equipe">Équipe<i class="fa-solid fa-users"></i></a></li>
           <li><a href="#Contact">contact<i class="fa-solid fa-phone"></i></a></li>
         </ul>
        <i class="fa-solid fa-bars" style="color: white;" ></i>
@@ -50,8 +52,43 @@
     </header>
     <!-----------------------Section MEAN------------------------------>
     <main>
+      <!-----------------------Section ABOUT------------------------------>
+      <section id="About" class="about">
+      <div class="about-content">
+        <h1>À propos de nous</h1>
+        <p>
+          Lorem ipsum <strong>Salah</strong> sit, amet consectetur adipisicing elit. 
+          Voluptates aliquam delectus ex consequatur doloribus iure dignissimos
+           sed quia dolor nemo ea consectetur ab ducimus dicta reprehenderit provident 
+           optio esse impedit commodi sint accusantium,
+           veniam placeat est corrupti! Consequatur, ipsam exercitationem.
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+           Ex id tempora repudiandae modi magni error autem? Atque, 
+           eaque ratione tenetur in asperiores itaque nobis nisi eius ex dignissimos
+            laboriosam distinctio ducimus eum, 
+          architecto exercitationem voluptatem quisquam. Deserunt,
+           sed? Rem, perferendis!
+        </p>
+        <a href="#Service" class="btn-about">
+          Découvrir nos services
+        </a>
+      </div>
+
+      <div class="about-image">
+        <img
+          src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg"
+          alt="Notre équipe"
+        />
+      </div>
+      </section>
+
+      
       <!-----------------------Section SERVICE------------------------------>
+      
       <div id="Service">
+
         <h1>Nos Services</h1>
         <section class="service">
           <div class="flex_part_s">
@@ -105,7 +142,7 @@
         </section>
       </div>
       <!-----------------------Section TEAM------------------------------>
-      <section class="team"  id="About">
+      <section class="team"  id="Equipe">
         <h1>Notre Équipe</h1>
         <p class="team-subtitle">
           Des experts passionnés au service de votre réussite
@@ -205,6 +242,49 @@
         </div>
       </section>
     </main>
+    <!-----------------------Section FOOTER------------------------------>
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-section">
+      <h3>Logo</h3>
+      <p>
+        Nous créons des solutions innovantes en développement web,
+        intelligence artificielle et design. Votre réussite est notre mission.
+      </p>
+      <div class="footer-socials">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-linkedin-in"></i>
+        <i class="fa-brands fa-github"></i>
+        <i class="fa-brands fa-instagram"></i>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h3>Liens utiles</h3>
+      <ul>
+        <li><a href="#Home">Accueil</a></li>
+        <li><a href="#About">À propos</a></li>
+        <li><a href="#Service">Services</a></li>
+        <li><a href="#Equipe">Équipe</a></li>
+        <li><a href="#Contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p><i class="fa-solid fa-envelope"></i> salahbouydsse@gmail.com</p>
+      <p><i class="fa-solid fa-phone"></i> +212-6714-04252</p>
+      <p><i class="fa-solid fa-location-dot"></i> Agadir, Maroc</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p></p>
+  </div>
+</footer>
+
   </body>
   <script src="project.js"></script>
 </html>
